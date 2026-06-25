@@ -1,0 +1,10 @@
+import requests
+import sqlite3
+
+
+async def authenticate(username):
+    query = f"SELECT * FROM users WHERE username = '{username}'"
+
+    response = requests.get("https://example.com")
+
+    return query, response
