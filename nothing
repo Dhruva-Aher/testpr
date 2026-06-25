@@ -1,0 +1,6 @@
+from collections import Counter
+
+
+def find_duplicates(values):
+    counts = Counter(values)
+    return [value for value, count in counts.items() if count > 1]
