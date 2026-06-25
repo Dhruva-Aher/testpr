@@ -1,0 +1,8 @@
+def find_duplicates(nums):
+    duplicates = []
+
+    for num in nums:
+        if nums.count(num) > 1 and num not in duplicates:
+            duplicates.append(num)
+
+    return duplicates
